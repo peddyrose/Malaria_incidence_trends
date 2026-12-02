@@ -1,12 +1,14 @@
 # Malaria Incidence Trends: Nigeria
 
-<img width="868" height="496" alt="image" src="Incidence and bed  time.png" />
+
 
 ## Project Overview
 
 This project analyzes malaria incidence trends in Nigeria using data preparation, statistical analysis and interactive visualization. The aim is to identify patterns and trends in malaria incidence, mortality, prevalence, prevention measures, seasonality and demographic groups.
 
 The work uses two datasets: a cleaned real-data workbook built from three public sources, and a synthetic LGA-level dataset generated for dashboarding and analysis practice. Both are described below.
+
+<img width="868" height="496" alt="image" src="Incidence and bed  time.png" />
 
 ## Project Deliverables
 
