@@ -1,5 +1,6 @@
 # Malaria Incidence Trends: Nigeria
 
+<img width="868" height="496" alt="image" src="Incidence and bed  time.png" />
 
 ## Project Overview
 
