@@ -1,7 +1,5 @@
 # Malaria Incidence Trends: Nigeria
 
-**Author:** Babatunde Fathia Oyindamola
-**Portfolio:** [datascienceportfol.io/bfathia333](https://www.datascienceportfol.io/bfathia333)
 
 ## Project Overview
 
@@ -112,4 +110,3 @@ The work uses two datasets: a cleaned real-data workbook built from three public
 
 ---
 
-Thank you for reviewing my project.
